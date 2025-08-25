@@ -1,0 +1,13 @@
+requests
+bs4
+
+
+
+
+datetime
+pandas
+tabulate
+streamlit
+
+
+
