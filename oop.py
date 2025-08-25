@@ -68,7 +68,7 @@ def main():
                 
                 
                       
-                  from webs1 import AmazonScraper
+                  from webscrapping import AmazonScraper
                     
                   st.success("✅ Scraper imported successfully!")
                   st.info(f"Scraper type: {type(scraper)}")
@@ -115,7 +115,7 @@ def main():
             progress_bar.progress(10)
             
             try:
-                from webs1 import AmazonScraper
+                from webscrapping import AmazonScraper
                 status_text.text("✅ Successfully imported scraper modules")
                 progress_bar.progress(20)
                 
